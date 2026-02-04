@@ -575,12 +575,7 @@ Frontend will be available at `http://localhost:5173`
 - [ ] Add automated testing (unit, integration, E2E)
 - [ ] Deploy to Azure/AWS with CI/CD pipeline
 
-## 👨‍💻 Author
 
-**Your Name**
-- Email: your.email@example.com
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Portfolio: [Your Portfolio](https://yourportfolio.com)
 
 ## 📄 License
 
