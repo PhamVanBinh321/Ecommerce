@@ -1,0 +1,6 @@
+@Sportswear.Api_HostAddress = http://localhost:5291
+
+GET {{Sportswear.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
